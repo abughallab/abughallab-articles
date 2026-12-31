@@ -49,3 +49,6 @@ content:
           preserve:
             - { start: '{{', end: '}}' }
             - { start: '{%', end: '%}' }
+settings:
+  content:
+    merge: true
