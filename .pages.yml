@@ -29,6 +29,10 @@ content:
       - name: cover
         label: صورة (اختياري)
         type: image
+      - name: slug
+        label: رقم المقال
+        description: يتعبأ تلقائيًا ويُستخدم في رابط المقال، لا تغيّره.
+        type: uuid
       - name: published
         label: منشور
         description: اتركه مفعّل عشان يظهر المقال في الموقع، وأطفئه لو تبيه مسودة.
