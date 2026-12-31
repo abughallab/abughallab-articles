@@ -1,0 +1,32 @@
+title: "مقالات أبوغلاب"
+description: "مقالات قانونية مبسطة عن الحقوق الوظيفية والقضاء الإداري والعمالي في السعودية، من أبوغلاب لصياغة اللوائح والمذكرات."
+lang: ar
+locale: ar_SA
+url: "https://abughallab.com"
+baseurl: "/articles"
+permalink: /:year/:month/:day/:title/
+timezone: Asia/Riyadh
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+feed:
+  path: feed.xml
+social:
+  name: أبوغلاب لصياغة اللوائح والمذكرات
+  links:
+    - https://x.com/lawadvisor1
+twitter:
+  username: lawadvisor1
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
+  - .pages.yml

@@ -1,0 +1,27 @@
+---
+layout: default
+title: المقالات
+---
+<section class="band hero">
+  <div class="wrap">
+    <h1>المقالات</h1>
+    <p>نشرح الأنظمة والقرارات اللي تمس حقوقك الوظيفية بلغة بسيطة.</p>
+  </div>
+</section>
+<main class="band">
+  <div class="wrap">
+    {% if site.posts.size > 0 %}
+    <div class="agrid">
+      {% for post in site.posts %}
+      <a class="art-card" href="{{ post.url | relative_url }}">
+        <small>{% if post.category %}{{ post.category }} · {% endif %}{{ post.date | date: "%Y/%m/%d" }}</small>
+        <h2>{{ post.title }}</h2>
+        {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty">المقالات جاية قريب، وتقدر تتابع جديدنا على <a href="https://x.com/lawadvisor1">حسابنا في إكس</a>.</p>
+    {% endif %}
+  </div>
+</main>

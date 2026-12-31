@@ -1,0 +1,47 @@
+media:
+  input: assets/uploads
+  output: /articles/assets/uploads
+content:
+  - name: posts
+    label: المقالات
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, category, published]
+      primary: title
+    create:
+      label: مقال جديد
+    fields:
+      - name: title
+        label: عنوان المقال
+        type: string
+        required: true
+      - name: category
+        label: التصنيف
+        type: select
+        options:
+          values: [حقوق وظيفية, القضاء الإداري, القضايا العمالية, بدلات القطاع الصحي, القضايا التجارية والعقود, عام]
+      - name: description
+        label: ملخص قصير
+        description: سطر أو سطرين يظهرون في بطاقة المقال وفي نتائج البحث.
+        type: text
+      - name: cover
+        label: صورة (اختياري)
+        type: image
+      - name: published
+        label: منشور
+        description: اتركه مفعّل عشان يظهر المقال في الموقع، وأطفئه لو تبيه مسودة.
+        type: boolean
+        default: true
+      - name: layout
+        type: string
+        default: post
+        hidden: true
+      - name: body
+        label: نص المقال
+        type: rich-text
+        options:
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
